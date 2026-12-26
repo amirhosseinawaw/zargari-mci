@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-26T18:59:20.641004+00:00",
+ "updated_at": "2026-12-26T22:38:48.452996+00:00",
  "channels": 31,
- "links_found": 3863,
- "unique_endpoints": 2145,
+ "links_found": 3858,
+ "unique_endpoints": 2160,
  "published": 400,
- "runtime_sec": 11
+ "runtime_sec": 8
 }
